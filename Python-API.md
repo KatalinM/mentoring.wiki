@@ -7,4 +7,5 @@ As always, this is not mandatory, these documents and videos helps you understan
 * [FastAPI tutorial - Youtube](https://youtu.be/GN6ICac3OXY) ~ 1h
 * [FastAPI tutorial - Youtube](https://youtu.be/7t2alSnE2-I?si=Tf0Yq7vc-ugpWxb3) ~ 4h in case you want to deep dive
 * [How to Create your Very First API tutorial](https://youtu.be/F43rgxq4CKw?si=ulkEirBbkb5r62Cp)  ~ 10 min in case you have no time :)
+* [Freecodecamp](https://www.freecodecamp.org/news/fastapi-helps-you-develop-apis-quickly/?utm_source=chatgpt.com)
 
