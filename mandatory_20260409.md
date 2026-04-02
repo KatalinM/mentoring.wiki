@@ -1,1 +1,0 @@
-# Hello, ha ezt megnyitottad, írj rám Teamsen. :)
