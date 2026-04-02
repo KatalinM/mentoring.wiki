@@ -31,3 +31,5 @@ Here you will find from week to week the learning material, links etc.
 [2026-03-26](https://github.com/KatalinM/mentoring/wiki/260326)
 
 [2026-04-02](https://github.com/KatalinM/mentoring/wiki/260402)
+
+[2026-04-02](https://github.com/KatalinM/mentoring/wiki/260409)
