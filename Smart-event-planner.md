@@ -1,10 +1,10 @@
 Here are a list of "tickets" not so detailed like it would look like in Jira, but for now it is OKish.
 
-You have to decide if a task is implementable or needs other tasks to be done as a precondition! Choose as you like and let us know if you have chosen something.
+You have to decide if a task is implementable or needs other tasks to be done as a precondition! Choose as you like and let us know if you have chosen something. (right now it seems better if you just write it in the chat, asap I will update it here as taken)
 
 Smart Event Planner tasks # TODO
 
-Concept:
+**Concept:**
 A platform where users can:
 - create events (team/discord/viber meetings, parties, study groups etc.)
 - invite others
