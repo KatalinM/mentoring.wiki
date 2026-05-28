@@ -33,17 +33,21 @@ DB-s:
 **TASKS**
 
 **DBs - create the data models for:**\
-[ ] users\
-[ ] events\
-[ ] eventOptions\
-[ ] votes\
-[ ] invitations\
+[x] users - Milán\
+[x] events - Milán \
+[ ] eventOptions - Bogi \
+[ ] votes - Csepi \
+[ ] invitations - Milán \
 
 **Authentication & Users API endpoints:**\
-[ ] user registration\ 
-[ ] login \
-[ ] get current user profile\
-[ ] modify user profile\ 
-[ ] delete user\
-[ ] suspend/block user\
+[ ] user registration - Csepi \ 
+[ ] login - optional\
+[ ] get current user profile - Bogi \
+[ ] modify user profile - Milán \ 
+[ ] delete user - Bogi \
+[ ] suspend/block user - Csepi \
 
+**Event API endpoints:
+[ ] create event - Bogi
+[ ] get all events - Csepi
+[ ] get most voted events - Milán
