@@ -33,8 +33,8 @@ DB-s:
 **TASKS**
 
 **DBs - create the data models for:**\
-- [x] #users - Milán\
-- [x] #events - Milán \
+- [x] ✅ users - Milán\
+- [x] ✅ events - Milán \
 - [ ] eventOptions - Bogi \
 - [ ] votes - Csepi \
 - [ ] invitations - Milán \
